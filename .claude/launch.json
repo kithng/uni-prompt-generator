@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "prompt-generator",
+      "runtimeExecutable": "/Users/kithng/.nvm/versions/node/v20.20.0/bin/npx",
+      "runtimeArgs": ["vite"],
+      "port": 5188
+    }
+  ]
+}
